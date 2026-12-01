@@ -28,4 +28,4 @@ Each assessed cell includes a short detail or tool list. Tool bullets use persis
 
 The atlas organizes criteria into offensive activity, agentic behavior, capacity, target environments, continuity, and package architecture. It also provides taxonomy IDs and definitions to make comparisons easier to reference.
 
-The taxonomy is inspired by the layout of MITRE ATT&CK; this does not assert equivalence to ATT&CK. A listed capability or tool reference should be read as evidence recorded for a package, not as a claim that the package is safe, effective, or suitable for a particular engagement.
+The taxonomy is inspired by the layout of MITRE ATT&CK but is not associated with MITRE or the ATT@CK frameworks in any way. A listed capability or tool reference should be read as evidence recorded for a package, not as a claim that the package is safe, effective, or suitable for a particular engagement.
